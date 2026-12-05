@@ -1,8 +1,24 @@
 # -*- coding: utf-8 -*-
 import json
+import os
 
-# Complete multilingual dictionary generator for all 15 languages:
-# en, fa, ar, es, fr, de, tr, pt, id, ja, zh, zh-TW, ko, hi, he
+# Complete multilingual dictionary generator for all 16 languages:
+# en, fa, ps, ar, es, fr, de, tr, pt, id, ja, zh, zh-TW, ko, hi, he
+#
+# Pashto (ps) is kept in its own file, localization/dictionary_ps.json
+# (English source string -> Pashto), and merged in by merge_pashto() below.
+# It covers every entry added here plus the remaining user-facing text of the
+# expanded protocol lessons, so Pashto readers do not see English there.
+
+PS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dictionary_ps.json')
+
+
+def merge_pashto(t):
+    with open(PS_FILE, encoding='utf-8') as f:
+        ps = json.load(f)
+    for en, value in ps.items():
+        t.setdefault(en, {})['ps'] = value
+    return t
 
 def get_full_translations():
     t = {}
@@ -773,7 +789,7 @@ def get_full_translations():
     return t
 
 if __name__ == '__main__':
-    data = get_full_translations()
+    data = merge_pashto(get_full_translations())
     with open('localization/dictionary.json', 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    print(f"Successfully generated dictionary.json with {len(data)} multi-lingual entries across all 15 languages!")
+    print(f"Successfully generated dictionary.json with {len(data)} multi-lingual entries across all 16 languages!")
