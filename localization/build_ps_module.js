@@ -76,10 +76,15 @@ const patterns = [
   [/^(\\d+), TLS from the start$/, "$1، له پیله TLS"]
 ];
 
+// The app passes the locale tag "en-US" through the translator (toLocaleString(b("en-US"))).
+// The shared RTL post-processor would wrap it in bidi isolates, which is not a valid locale
+// and throws a RangeError in the packet inspector, so bare locale tags are left untouched.
+const post = s => /^[a-z]{2,3}(-[A-Z]{2})?$/.test(s) ? s : d(s);
+
 const ps = {
   strings,
   patterns,
-  post: d
+  post
 };
 
 export default ps;
