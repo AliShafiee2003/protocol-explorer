@@ -47,8 +47,9 @@ This fork significantly expands the scope and capabilities of the original explo
 - Deep inspection across all 4 OSI/TCP-IP layers (Ethernet, IPv4, TCP/UDP, Application).
 - Formatted hex dumps and decoded header details for educational analysis.
 
-### 5. 🌍 Full Multilingual Localization (15 Languages)
-- Fully translated into all 15 supported languages: **Persian (فارسی)**, **English**, **Arabic (العربية)**, **Spanish (Español)**, **French (Français)**, **German (Deutsch)**, **Turkish (Türkçe)**, **Portuguese (Português)**, **Indonesian (Bahasa Indonesia)**, **Japanese (日本語)**, **Simplified Chinese (简体中文)**, **Traditional Chinese (繁體中文)**, **Korean (한국어)**, **Hindi (हिन्दी)**, and **Hebrew (עברית)**.
+### 5. 🌍 Full Multilingual Localization (16 Languages)
+- Fully translated into all 16 supported languages: **Persian (فارسی)**, **Pashto (پښتو)**, **English**, **Arabic (العربية)**, **Spanish (Español)**, **French (Français)**, **German (Deutsch)**, **Turkish (Türkçe)**, **Portuguese (Português)**, **Indonesian (Bahasa Indonesia)**, **Japanese (日本語)**, **Simplified Chinese (简体中文)**, **Traditional Chinese (繁體中文)**, **Korean (한국어)**, **Hindi (हिन्दी)**, and **Hebrew (עברית)**.
+- **Pashto (پښتو)** is written in standard Afghan Pashto, right-to-left, with the bundled Vazirmatn font (it covers every Pashto letter: ټ ډ ړ ږ ښ څ ځ ګ ڼ ې ۍ). Its translations live in `localization/chunk_*_ps.json` and `localization/dictionary_ps.json`; rebuild with `python localization/build_dictionary.py`, `node localization/build_ps_module.js` and `node localization/inject_translations.js`, and register it in the app with `node localization/register_ps.js`.
 
 ---
 

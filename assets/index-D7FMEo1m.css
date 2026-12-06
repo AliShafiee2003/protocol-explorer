@@ -6,3 +6,6 @@
 @font-face{font-family:'Vazirmatn';font-weight:700;font-style:normal;font-display:swap;src:url(./Vazirmatn-Bold.woff2) format('woff2')}
 [lang|=fa],[lang="fa"]{font-family:'Vazirmatn',Iosevka,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 [lang|=fa] pre,[lang|=fa] code,[lang|=fa] .mono,[lang|=fa] .packet-byte,[lang|=fa] .wire-cell,[lang|=fa] .f-hex,[lang|=fa] .f-dec{font-family:Iosevka,'Vazirmatn',monospace}
+/* Pashto (ps) */
+[lang|=ps]{font-family:'Vazirmatn',Iosevka,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+[lang|=ps] pre,[lang|=ps] code,[lang|=ps] .mono,[lang|=ps] .packet-byte,[lang|=ps] .wire-cell,[lang|=ps] .f-hex,[lang|=ps] .f-dec{font-family:Iosevka,'Vazirmatn',monospace}
