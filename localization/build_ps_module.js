@@ -50,6 +50,8 @@ const patterns = [
   [/^(Ethernet II|IPv4|UDP|TCP) · (\\d+) bytes$/, "$1 · $2 بایټه"],
   [/^(Application Data|Handshake|Change Cipher Spec), ([\\d,]+) bytes?$/, "$1، $2 بایټه"],
   [/^([\\d,]+) bytes: report\\.pdf, bytes (.+)$/, "$1 بایټه: report.pdf، بایټونه $2"],
+  [/^VOICE (\\d+)$/, "غږ $1"],
+  [/^REMOTE (\\d+)$/, "د هغوی غږ $1"],
   [/^(.+) h later$/, "$1 ساعته وروسته"],
   [/^(.+) min later$/, "$1 دقیقې وروسته"],
   [/^(.+) s later$/, "$1 ثانیې وروسته"],

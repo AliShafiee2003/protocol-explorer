@@ -28,6 +28,11 @@ for (const target of langFiles) {
   for (const [englishKey, translations] of Object.entries(dict)) {
     if (translations[target.code]) {
       langTranslations[englishKey] = translations[target.code];
+      // Keys are re-read from data-t attributes on language switches, and HTML turns
+      // "\r\n" into "\n" there, so also register the "\n" form of such keys.
+      if (englishKey.includes('\r\n')) {
+        langTranslations[englishKey.replace(/\r\n/g, '\n')] = translations[target.code];
+      }
     }
   }
 
